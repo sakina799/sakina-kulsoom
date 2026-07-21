@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sakina Kulsoom | Portfolio</title>
+  <link rel="icon" type="image/png" href="logo_cutout.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Top nav bar ===== -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero" id="top">
+    <div class="hero-card">
+      <div class="hero-text">
+        <p class="hi">Hi! I Am</p>
+        <h1 class="name">Sakina Kulsoom</h1>
+        <p class="role">Computer Engineering Student</p>
+      </div>
+      <div class="hero-photo">
+        <img src="logo_cutout.png" alt="Sakina Kulsoom" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== About + Education ===== -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-col">
+        <h2>About Me</h2>
+        <p>I'm Sakina Kulsoom, a Computer Engineering student and Full-Stack Developer passionate about building modern web applications and AI-powered solutions. I enjoy creating responsive user interfaces, developing scalable back-end systems, and solving real-world problems through technology. I'm always learning, building, and looking for opportunities to grow as a developer.</p>
+      </div>
+      <div class="edu-col">
+        <h2>Education</h2>
+        <p class="edu-degree">B.S. Computer Engineering</p>
+        <p class="edu-school">COMSATS University Islamabad</p>
+        <p class="edu-degree" style="margin-top:1.4rem;">Intermediate (ICS)</p>
+        <p class="edu-school">Bahria College · 844 marks</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="skills" id="skills">
+    <div class="skills-inner">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-label">Languages</div>
+        <div class="skill-vals"><span>Python</span><span>C / C++</span><span>SQL</span><span>HTML</span><span>CSS</span></div>
+
+        <div class="skill-label">Frameworks</div>
+        <div class="skill-vals"><span>Flask</span><span>Next.js</span><span>TypeScript</span><span>LangChain</span><span>Tailwind CSS</span></div>
+
+        <div class="skill-label">AI / LLM</div>
+        <div class="skill-vals"><span>Groq API</span><span>OpenAI APIs</span><span>Structured Prompting</span><span>LangChain Chains</span></div>
+
+        <div class="skill-label">Backend &amp; Auth</div>
+        <div class="skill-vals"><span>Firebase</span><span>Firestore</span><span>REST APIs</span><span>Session Auth</span></div>
+
+        <div class="skill-label">Hardware &amp; EDA</div>
+        <div class="skill-vals"><span>Arduino</span><span>Microcontrollers</span><span>MATLAB</span><span>Proteus</span><span>AutoCAD</span><span>PCB Design</span></div>
+
+        <div class="skill-label">Tools</div>
+        <div class="skill-vals"><span>Git / GitHub</span><span>Vercel</span><span>VS Code</span><span>FlutterFlow</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="projects" id="projects">
+    <div class="projects-inner">
+      <h2>Projects</h2>
+      <div class="project-grid">
+
+        <article class="project-card">
+          <span class="star-tag">Featured</span>
+          <h3>AI Resume Coach</h3>
+          <p>Full-stack Flask app using LangChain and Groq's Llama models to analyze PDF/DOCX resumes, score ATS compatibility, and export an AI-rewritten resume.</p>
+          <p class="tech">Flask · LangChain · Groq · Firebase · Python</p>
+        </article>
+
+        <article class="project-card">
+          <span class="star-tag">Featured</span>
+          <h3>AI Tutor Dashboard</h3>
+          <p>Next.js platform that generates personalized lesson plans, auto quizzes, and progress tracking from a student's own study material via the Groq API.</p>
+          <p class="tech">Next.js · TypeScript · Firebase · Groq</p>
+        </article>
+
+        <article class="project-card">
+          <h3>INSIGHT-FI</h3>
+          <p>Smart Wi-Fi access with a PHP backend that manages connectivity and delivers demographic-based content suggestions. Final Year Project.</p>
+          <p class="tech">HTML · CSS · PHP</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Autonomous Sumo Robot</h3>
+          <p>Competition robot for IEEE Robian — circuit design, motor-driver integration, and real-time control logic.</p>
+          <p class="tech">Circuit Design · Embedded Systems</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Fire Detection System</h3>
+          <p>Embedded C on a microcontroller reading temperature and flame sensor data to trigger real-time alarms.</p>
+          <p class="tech">Embedded C · Microcontrollers · Sensors</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Hospital Database</h3>
+          <p>Patient record management system with structured queries and relational data design.</p>
+          <p class="tech">MySQL</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Quiz Game App</h3>
+          <p>Interactive mobile quiz game with scoring and multiple question sets.</p>
+          <p class="tech">FlutterFlow</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Power Supply Design</h3>
+          <p>Custom power supply circuit design and hardware implementation.</p>
+          <p class="tech">PCB Design · AutoCAD</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h2>Contact Me</h2>
+        <p class="contact-sub">Open to internships, collaborations, and interesting problems. Reach out any time — I usually reply fast.</p>
+        <ul class="contact-list">
+          <li><span class="ci">✉</span> sakinakulsoom46@gmail.com</li>
+          <li><span class="ci">☏</span> 0316-0531607</li>
+          <li><span class="ci">⌖</span> Pakistan Town, Rawalpindi</li>
+        </ul>
+        <div class="social">
+          <a href="#" target="_blank">GitHub</a>
+          <a href="#" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <label>Name<input type="text" placeholder="Your name" /></label>
+        <label>Email<input type="email" placeholder="you@email.com" /></label>
+        <label>Message<textarea rows="4" placeholder="What's on your mind?"></textarea></label>
+        <button type="button">Send Message</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">© 2026 Sakina Kulsoom · Computer Engineer</footer>
+
+</body>
+</html>
